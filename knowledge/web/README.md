@@ -100,8 +100,8 @@ Local toolchain at verification: Node 26.13.1, npm 11.20.0, Bun 1.4.4, Deno
 | [pinia.md](pinia.md) | Stores, composition, SSR, testing |
 | [nuxt.md](nuxt.md) | Nuxt app structure, data fetching, server routes, rendering |
 | [tailwindcss.md](tailwindcss.md) | Tailwind v4 setup, theme, class detection, variants |
-| [nuxt-ui.md](nuxt-ui.md) | Nuxt UI components, theming, icons, forms, SSR |
-| [nuxt-ui-tooling.md](nuxt-ui-tooling.md) | Theme Studio and export, official `nuxt-ui` skill, browser Ask, MCP, Markdown docs |
+| [nuxt-ui.md](nuxt-ui.md) | Nuxt UI overview, install (Nuxt/Vue/Vite), theming, CSS tokens, customization priority, icons, SSR, links to subsystem notes |
+| [nuxt-ui-tooling.md](nuxt-ui-tooling.md) | Nuxt UI tooling: Theme Studio and export, official nuxt-ui skill, browser Ask, MCP tools, Markdown docs |
 | [testing.md](testing.md) | Vitest, Vue Test Utils, Nuxt tests, test strategy |
 | [browser-automation.md](browser-automation.md) | Playwright, Puppeteer, locators, fixtures, CI |
 | [animejs.md](animejs.md) | Anime.js animation, timelines, stagger, scope |
@@ -111,6 +111,11 @@ Local toolchain at verification: Node 26.13.1, npm 11.20.0, Bun 1.4.4, Deno
 | [vue-reactivity.md](vue-reactivity.md) | Reactive state, ref/reactive, computed, watchers, cleanup, unwrapping and reactivity performance |
 | [vue-composables.md](vue-composables.md) | Composables, reactive inputs, cleanup, provide/inject, custom directives, plugins and testing |
 | [vue-components.md](vue-components.md) | SFCs, templates, props, events, v-model, slots, attributes, provide/inject, async and built-in components, lifecycle |
+| [nuxt-ui-forms.md](nuxt-ui-forms.md) | Nuxt UI forms: UForm/UFormField, schema and custom validation, errors, AuthForm, FileUpload |
+| [nuxt-ui-tables.md](nuxt-ui-tables.md) | Nuxt UI tables: UTable/TanStack Table, sorting, filtering, pagination, selection, expansion, Listbox, Tree |
+| [nuxt-ui-overlays.md](nuxt-ui-overlays.md) | Nuxt UI overlays and shortcuts: UApp, useOverlay, useToast, Modal/Slideover/Drawer, CommandPalette, defineShortcuts, useTour |
+| [nuxt-ui-layouts.md](nuxt-ui-layouts.md) | Nuxt UI layouts and navigation: dashboard shell, Header/Footer/Sidebar, Page components, navigation wiring |
+| [nuxt-ui-chat-editor-chart.md](nuxt-ui-chat-editor-chart.md) | Nuxt UI chat/editor/charts: Chat* with Vercel AI SDK, Editor* with TipTap 3, UChart with TanStack Charts |
 
 ## High-frequency rules
 
