@@ -11,6 +11,7 @@ message conventions; this store uses Conventional Commits for its own history.
 | Topic | Use it for |
 |---|---|
 | [conventional-commits.md](conventional-commits.md) | Commit message format, types, scopes, breaking changes, footers, SemVer mapping, tooling |
+| [conventional-branch.md](conventional-branch.md) | Branch naming convention with type prefixes, AI agent prefixes, description grammar and regex, trunk branches, enforcement tooling, bot branch names |
 
 ## Not covered yet
 
@@ -19,3 +20,7 @@ message conventions; this store uses Conventional Commits for its own history.
 - Signing, hooks, submodules, worktrees, and large repositories
 - Release automation, changelog generation, and versioning workflows
 - Git configuration, aliases, and performance tuning
+
+## Additional resources
+
+- [Conventional Branch](https://conventionalbranch.org/)
