@@ -34,6 +34,8 @@ target the 2024 edition.
 | [cargo-and-tooling.md](cargo-and-tooling.md) | Cargo, workspaces, dependencies, testing, lints, logs, tools |
 | [unsafe-and-ffi.md](unsafe-and-ffi.md) | Safety contracts, MaybeUninit, FFI, 2024 unsafe changes, Miri |
 | [modern-rust.md](modern-rust.md) | Edition 2024 and notable stable features through Rust 1.100 |
+| [serde.md](serde.md) | Serde data model, derive and attributes, enum tagging, lifetimes, feature flags, no_std, manual impls |
+| [serde-formats.md](serde-formats.md) | Choosing and using serde_json, toml, ron and related formats: features, limits, security, pitfalls |
 
 ## High-frequency rules
 
