@@ -116,6 +116,7 @@ Local toolchain at verification: Node 26.13.1, npm 11.20.0, Bun 1.4.4, Deno
 | [nuxt-ui-overlays.md](nuxt-ui-overlays.md) | Nuxt UI overlays and shortcuts: UApp, useOverlay, useToast, Modal/Slideover/Drawer, CommandPalette, defineShortcuts, useTour |
 | [nuxt-ui-layouts.md](nuxt-ui-layouts.md) | Nuxt UI layouts and navigation: dashboard shell, Header/Footer/Sidebar, Page components, navigation wiring |
 | [nuxt-ui-chat-editor-chart.md](nuxt-ui-chat-editor-chart.md) | Nuxt UI chat/editor/charts: Chat* with Vercel AI SDK, Editor* with TipTap 3, UChart with TanStack Charts |
+| [javascript-naming.md](javascript-naming.md) | JavaScript/TypeScript naming conventions: identifiers, constants, files; Vue component, prop, event, composable, directive and Pinia store naming; React component, hook, state and event naming; TypeScript and lint enforcement |
 
 ## High-frequency rules
 
