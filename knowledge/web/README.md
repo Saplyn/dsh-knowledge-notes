@@ -99,7 +99,7 @@ Local toolchain at verification: Node 26.13.1, npm 11.20.0, Bun 1.4.4, Deno
 | [vue-router.md](vue-router.md) | Vue Router 5, guards, file-based routing, data loaders |
 | [pinia.md](pinia.md) | Stores, composition, SSR, testing |
 | [nuxt.md](nuxt.md) | Nuxt app structure, data fetching, server routes, rendering |
-| [tailwindcss.md](tailwindcss.md) | Tailwind v4 setup, theme, class detection, variants |
+| [tailwindcss.md](tailwindcss.md) | Tailwind v4 overview: Vite setup, CSS-first theme, class detection, variants, reusable components, performance; links to detailed notes |
 | [nuxt-ui.md](nuxt-ui.md) | Nuxt UI overview, install (Nuxt/Vue/Vite), theming, CSS tokens, customization priority, icons, SSR, links to subsystem notes |
 | [nuxt-ui-tooling.md](nuxt-ui-tooling.md) | Nuxt UI tooling: Theme Studio and export, official nuxt-ui skill, browser Ask, MCP tools, Markdown docs |
 | [testing.md](testing.md) | Vitest, Vue Test Utils, Nuxt tests, test strategy |
@@ -117,6 +117,10 @@ Local toolchain at verification: Node 26.13.1, npm 11.20.0, Bun 1.4.4, Deno
 | [nuxt-ui-layouts.md](nuxt-ui-layouts.md) | Nuxt UI layouts and navigation: dashboard shell, Header/Footer/Sidebar, Page components, navigation wiring |
 | [nuxt-ui-chat-editor-chart.md](nuxt-ui-chat-editor-chart.md) | Nuxt UI chat/editor/charts: Chat* with Vercel AI SDK, Editor* with TipTap 3, UChart with TanStack Charts |
 | [javascript-naming.md](javascript-naming.md) | JavaScript/TypeScript naming conventions: identifiers, constants, files; Vue component, prop, event, composable, directive and Pinia store naming; React component, hook, state and event naming; TypeScript and lint enforcement |
+| [tailwindcss-custom-styles.md](tailwindcss-custom-styles.md) | Custom styles: arbitrary values/properties, @layer, @utility (simple and functional), @custom-variant, @apply/@reference, functions and directives |
+| [tailwindcss-variants.md](tailwindcss-variants.md) | Variants and states: hover/focus, group/peer/in, ARIA/data, dark mode, responsive breakpoints, container queries, arbitrary and custom variants |
+| [tailwindcss-theme.md](tailwindcss-theme.md) | Theme variables and design tokens: @theme namespaces, extending/overriding, inline/static, keyframes, sharing, consuming tokens |
+| [tailwindcss-upgrade.md](tailwindcss-upgrade.md) | Upgrading from v3: upgrade tool, PostCSS/Vite/CLI packages, renamed and removed utilities, default behavior changes, RTL and variant changes |
 
 ## High-frequency rules
 

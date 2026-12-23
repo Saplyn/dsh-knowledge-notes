@@ -1,6 +1,6 @@
 # Tailwind CSS
 
-> Last verified: 2026-12-17 · Applies to: Tailwind CSS 4.3 (4.3.5) · Status: verified
+> Last verified: 2026-12-23 · Applies to: Tailwind CSS 4.3 (4.3.5) · Status: verified
 > Sources: [Tailwind CSS docs](https://tailwindcss.com/docs), [Installation with Vite](https://tailwindcss.com/docs/installation/using-vite), [Theme variables](https://tailwindcss.com/docs/theme), [Detecting classes](https://tailwindcss.com/docs/detecting-classes-in-source-files), [Dark mode](https://tailwindcss.com/docs/dark-mode), [v4.3 release](https://tailwindcss.com/blog/tailwindcss-v4-3)
 
 Tailwind is a utility-first CSS framework. Use it when you want styles composed
@@ -120,6 +120,17 @@ palette values so themes and dark mode can change in one place.
   design-system concern, not just a class-name concern.
 - Tailwind v4.3 is the version verified here. v4.2 added a webpack plugin and
   new neutral palettes; v4.3 added the features listed above.
+
+## Related topics
+
+- [tailwindcss-theme.md](tailwindcss-theme.md): theme variables and design
+  tokens in depth.
+- [tailwindcss-variants.md](tailwindcss-variants.md): states, dark mode,
+  responsive and container queries, arbitrary and custom variants.
+- [tailwindcss-custom-styles.md](tailwindcss-custom-styles.md): arbitrary
+  values, `@utility`, `@custom-variant`, functions and directives.
+- [tailwindcss-upgrade.md](tailwindcss-upgrade.md): upgrading a project from
+  v3 to v4.
 
 ## Sources
 
