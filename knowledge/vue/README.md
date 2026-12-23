@@ -17,6 +17,8 @@ components, composables, reactivity, and SSR/production delivery.
 | [vue-router.md](vue-router.md) | Vue Router 5, guards, file-based routing, data loaders |
 | [pinia.md](pinia.md) | Stores, composition, SSR, testing |
 | [vue-ssr-production.md](vue-ssr-production.md) | SSR/SSG, hydration, performance, accessibility, security and production deployment |
+| [vueuse.md](vueuse.md) | VueUse 15 overview: packages, install, reactive arguments, cleanup, SSR/Nuxt, components, add-ons, upgrade notes |
+| [vueuse-functions.md](vueuse-functions.md) | VueUse common functions: storage, theme/media, DOM/events, fetch/WebSocket, timers/debounce, watch pitfalls |
 
 ## Additional resources
 
