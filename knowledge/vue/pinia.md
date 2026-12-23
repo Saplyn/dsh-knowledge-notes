@@ -136,7 +136,7 @@ beforeEach(() => {
 - Tests for stores that use SSR should verify both server-created state and
   client hydration behavior.
 - For Vitest configuration and component-mounting patterns, see
-  [testing.md](testing.md).
+  [testing.md](../web/testing.md).
 
 ## Plugins, persistence, and reset
 

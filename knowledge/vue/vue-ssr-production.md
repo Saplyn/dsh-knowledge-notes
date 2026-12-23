@@ -20,7 +20,7 @@
 - **Frameworks:** for production SSR/SSG use a Vue framework such as Nuxt, Vike,
   Astro or Quasar. They coordinate server and client builds, routing, data and
   hydration. For a client-only app, plain Vue + Vite is simpler unless the
-  framework's other features are needed. See [Nuxt](nuxt.md), [Vue
+  framework's other features are needed. See [Nuxt](../nuxt/nuxt.md), [Vue
   Router](vue-router.md) and [Pinia](pinia.md).
 
 Vue can also be embedded as standard Web Components, used as a standalone script
@@ -159,7 +159,7 @@ highly dynamic components.
 - Deploy the generated `dist/` (and server output for SSR) with correct cache
   headers and asset URLs. Verify the production build, not only the dev server,
   and run critical E2E journeys against a staging or production-like build.
-- For testing strategy, see [unit and component testing](testing.md): Vitest and
+- For testing strategy, see [unit and component testing](../web/testing.md): Vitest and
   Vue Test Utils for units/components, Playwright for browser journeys, and
   direct or host-component tests for composables. Vite does not type-check;
-  run `vue-tsc --noEmit` separately (see [TypeScript](typescript.md)).
+  run `vue-tsc --noEmit` separately (see [TypeScript](../typescript/typescript.md)).

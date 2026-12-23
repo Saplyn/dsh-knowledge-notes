@@ -7,7 +7,7 @@ Tailwind is a utility-first CSS framework. Use it when you want styles composed
 in markup and a token-driven design system. It is not automatically the right
 choice for every app; large stores of bespoke CSS can be simpler without it.
 Nuxt UI provides a Vue/Nuxt component system built on Tailwind; see
-[nuxt-ui.md](nuxt-ui.md).
+[nuxt-ui.md](../nuxt-ui/nuxt-ui.md).
 
 ## Vite setup (v4)
 

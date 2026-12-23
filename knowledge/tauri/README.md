@@ -23,7 +23,7 @@ but makes the target OS and webview part of your compatibility matrix.
 - Keep rendering and transient UI state in the frontend. Put OS access,
   durable data and multi-window state in the Rust core. For example, expose
   `list_projects` rather than giving a view arbitrary SQL execution. See
-  [SQLite in Rust](../sql/sqlite-rust.md) and [Vue](../web/vue.md).
+  [SQLite in Rust](../sql/sqlite-rust.md) and [Vue](../vue/vue.md).
 - Audit Electron dependencies before migrating: browser-compatible UI code
   may transfer, but Node filesystem calls, native Node addons and preload
   bridges need replacements. Prefer Electron if identical Chromium behavior

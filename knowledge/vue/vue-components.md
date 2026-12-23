@@ -57,7 +57,7 @@ optimizations. A `.vue` file is normally compiled into an ES module.
   types are insufficient.
 - `lang="ts"` enables TypeScript in script and template expressions; generic
   components use `<script setup generic="T extends ...">`. Run `vue-tsc` for SFC
-  type checking; Vite only transpiles. See [TypeScript](typescript.md).
+  type checking; Vite only transpiles. See [TypeScript](../typescript/typescript.md).
 - `<style scoped>` scopes CSS to the component, with `:deep()` for intentional
   descendant styling. Slot content is authored in the parent's render scope, so
   the child's scoped styles do not apply to it.

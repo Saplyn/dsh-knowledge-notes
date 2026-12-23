@@ -133,7 +133,7 @@ Common API:
 - Use coverage to find untested branches, not as a target to maximize.
 - The TypeScript tooling caveat still applies: `vue-tsc` type-checking of Vue
   projects at verification uses TypeScript 6, not TypeScript 7. See
-  [typescript.md](typescript.md).
+  [typescript.md](../typescript/typescript.md).
 
 ## Sources
 

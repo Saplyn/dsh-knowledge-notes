@@ -102,7 +102,7 @@ Other families: `UCommandPalette`, `UContentSearch`/`UContentNavigation`/`UConte
 ## Version and integration notes
 
 - 4.9+: `theme.unstyled`, focus-outline behavior; 4.11+ (Vue) / 4.1+ (Nuxt): `experimental.componentDetection`; 4.12+: `--ui-chart-*`; 4.13+: `ui.eslint` Nuxt option.
-- The current Vue type-checking setup still uses `vue-tsc` with TypeScript 6 at verification because `vue-tsc` is not yet compatible with TypeScript 7. See [typescript.md](typescript.md).
+- The current Vue type-checking setup still uses `vue-tsc` with TypeScript 6 at verification because `vue-tsc` is not yet compatible with TypeScript 7. See [typescript.md](../typescript/typescript.md).
 - `UTable` uses TanStack Table v8; `UEditor` uses TipTap 3; chat uses Vercel AI SDK `UIMessage` parts; `UChart` uses TanStack Charts v1. Each is a peer/optional dependency you install when using that family.
 - For exact props, slots, and events, check the installed version's types and component docs. See [Nuxt UI tooling](nuxt-ui-tooling.md) for the official skill, Theme Studio, browser Ask, MCP, and raw Markdown docs.
 

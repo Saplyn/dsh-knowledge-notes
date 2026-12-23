@@ -63,7 +63,10 @@ for SQLite. SQLite does have extensions; see
 
 - [Rust](../rust/README.md) — language and tooling conventions; SQLite-specific
   Rust guidance is in [sqlite-rust.md](sqlite-rust.md).
-- [Web development](../web/README.md) — Vue/Nuxt and Node/Bun/Deno; the
+- [Web development](../web/README.md) and its stack domains — Node/Bun/Deno,
+  with [Vue](../vue/README.md), [Nuxt](../nuxt/README.md),
+  [Nuxt UI](../nuxt-ui/README.md), [Tailwind CSS](../tailwindcss/README.md),
+  [TypeScript](../typescript/README.md), and [Vite](../vite/README.md); the
   JavaScript SQLite guidance is in [sqlite-javascript.md](sqlite-javascript.md).
 - [Git](../git/README.md) — repository and commit conventions.
 

@@ -15,8 +15,9 @@ local checkout is normally
 ## What it does
 
 - Stores project-agnostic notes about languages, libraries, tools, and
-  engineering practices. The current domains are Rust, Tauri, SQL/SQLite, web
-  development, and Git conventions.
+  engineering practices. The current domains include Rust, Tauri, SQL/SQLite,
+  web development, Tailwind CSS, Vue, Nuxt, Nuxt UI, TypeScript, Vite, and Git
+  conventions.
 - Gives agents a choice of two ways to find notes: the optional
   [dsh-knowledge plugin](https://github.com/Saplyn/dsh-knowledge-plugin)
   or the standalone [router](AGENTS.md). Both keep the Markdown files
@@ -164,7 +165,13 @@ The current domain notes are:
 | Rust | [Rust README](knowledge/rust/README.md) — language, ownership, errors, patterns, async, Cargo, unsafe, edition 2024, resources |
 | SQL / SQLite | [SQL README](knowledge/sql/README.md) — SQL fundamentals, design/indexing, SQLite, extensions (FTS5, R*Tree, Vec1), Rust/Python/JS/Go bindings |
 | Git | [Git README](knowledge/git/README.md) — Conventional Commits, commit types and scopes, breaking changes, footers, SemVer mapping |
-| Web development | [Web README](knowledge/web/README.md) — Vue/Nuxt, runtimes and packages, Vite, TypeScript, testing, Tailwind, Nuxt UI, browser automation, visuals |
+| Web development | [Web README](knowledge/web/README.md) — runtimes and packages, testing, browser automation, visuals, naming; links to the stack domains below |
+| Tailwind CSS | [Tailwind CSS README](knowledge/tailwindcss/README.md) — v4 setup, theme, variants, custom styles, migration |
+| Vue | [Vue README](knowledge/vue/README.md) — Vue 3, Router, Pinia, components, composables, reactivity, SSR |
+| Nuxt | [Nuxt README](knowledge/nuxt/README.md) — app structure, data fetching, server routes, rendering |
+| Nuxt UI | [Nuxt UI README](knowledge/nuxt-ui/README.md) — components, theming, forms/tables/overlays/layouts, tooling |
+| TypeScript | [TypeScript README](knowledge/typescript/README.md) — types, tsconfig, TS 7, tooling compatibility |
+| Vite | [Vite README](knowledge/vite/README.md) — dev server, config, env, build, plugins |
 
 ## Using it with another agent
 

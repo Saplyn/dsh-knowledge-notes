@@ -176,7 +176,7 @@ composables/components.
 ## Testing composables
 
 - A composable that uses only reactivity APIs can be invoked directly and its
-  returned refs/actions asserted. See [testing](testing.md).
+  returned refs/actions asserted. See [testing](../web/testing.md).
 - A composable that uses lifecycle hooks or `provide`/`inject` needs a host
   component instance. The official testing guide uses a small `withSetup` helper
   that creates an app/component, calls the composable in `setup()`, and returns

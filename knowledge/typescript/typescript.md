@@ -123,7 +123,7 @@ const routes = {
   errors; do not use it to avoid fixing your own types.
 - For Node.js 26's built-in type stripping, use erasable syntax and
   `erasableSyntaxOnly` + `verbatimModuleSyntax`; see
-  [runtime-and-packages.md](runtime-and-packages.md).
+  [runtime-and-packages.md](../web/runtime-and-packages.md).
 
 ## TypeScript 7 and current tooling
 

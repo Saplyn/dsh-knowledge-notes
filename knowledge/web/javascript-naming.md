@@ -86,12 +86,12 @@ There is no language-wide rule; match the framework and keep it consistent.
 - Composables use a camelCase `use` prefix (`useMouse`, `useFetch`). Stateful
   logic goes in a composable; stateless helpers such as formatting or
   validation are plain functions without `use`. See
-  [Vue composables](vue-composables.md).
+  [Vue composables](../vue/vue-composables.md).
 - In `<script setup>`, a camelCase variable starting with `v` (`vFocus`)
   becomes the `v-focus` directive; `app.directive('focus', ...)` registers a
   directive without the `v-` prefix.
 - Pinia store factories follow the composable convention: `useCartStore`,
-  `useUserStore`. See [Pinia](pinia.md).
+  `useUserStore`. See [Pinia](../vue/pinia.md).
 
 ## React
 
@@ -138,12 +138,12 @@ There is no language-wide rule; match the framework and keep it consistent.
 
 ## Related notes
 
-- [Vue components](vue-components.md) — SFC structure, props, events and
+- [Vue components](../vue/vue-components.md) — SFC structure, props, events and
   component API.
-- [Vue composables](vue-composables.md) — composable behavior, directives and
+- [Vue composables](../vue/vue-composables.md) — composable behavior, directives and
   plugins.
-- [Pinia](pinia.md) — store definition and usage.
-- [TypeScript](typescript.md) — type system and tooling.
+- [Pinia](../vue/pinia.md) — store definition and usage.
+- [TypeScript](../typescript/typescript.md) — type system and tooling.
 
 ## Adjacent topics not covered yet
 

@@ -21,9 +21,9 @@ stable release at verification is **3.5.48** (npm snapshot 2026-12-18).
   testing composables.
 - [Vue SSR and production](vue-ssr-production.md) — SPA/SSR/SSG choices,
   hydration, performance, accessibility, security and production deployment.
-- [Vue Router](vue-router.md), [Pinia](pinia.md), [Nuxt](nuxt.md),
-  [unit/component testing](testing.md), [TypeScript](typescript.md),
-  [Vite](vite.md), [Nuxt UI](nuxt-ui.md).
+- [Vue Router](vue-router.md), [Pinia](pinia.md), [Nuxt](../nuxt/nuxt.md),
+  [unit/component testing](../web/testing.md), [TypeScript](../typescript/typescript.md),
+  [Vite](../vite/vite.md), [Nuxt UI](../nuxt-ui/nuxt-ui.md).
 
 ## Core shape
 
@@ -51,8 +51,8 @@ stable release at verification is **3.5.48** (npm snapshot 2026-12-18).
 Vue is designed to be incrementally adoptable: standalone script/CDN usage,
 embedded Web Components, a client-rendered single-page application (SPA),
 full-stack SSR, static-site generation (SSG), desktop/mobile apps, and even
-custom renderers. Use [Vite](vite.md) for a client-only Vue app. Use a Vue
-framework such as [Nuxt](nuxt.md), Vike, Astro or Quasar when you need SSR,
+custom renderers. Use [Vite](../vite/vite.md) for a client-only Vue app. Use a Vue
+framework such as [Nuxt](../nuxt/nuxt.md), Vike, Astro or Quasar when you need SSR,
 SSG, file-based routing or server routes; frameworks are optional when those
 features are not needed. Without a build step, use a global or native ESM build
 and remember that the in-browser compiler adds roughly 14 kB min+gzip. The old
@@ -71,7 +71,7 @@ and remember that the in-browser compiler adds roughly 14 kB min+gzip. The old
 - Recommended editor: VS Code with the **Vue - Official** extension (formerly
   Volar). WebStorm and LSP editors support the Vue language server too. Run
   `vue-tsc --noEmit` for SFC type checking; Vite transpiles but does not
-  type-check. See [TypeScript](typescript.md).
+  type-check. See [TypeScript](../typescript/typescript.md).
 - Use `eslint-plugin-vue` for SFC-specific linting and Prettier or the Vue -
   Official formatter for formatting. Vue DevTools inspects the component tree,
   state and performance.

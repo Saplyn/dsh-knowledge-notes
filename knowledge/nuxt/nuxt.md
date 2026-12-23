@@ -91,7 +91,7 @@ const { data, pending, error, refresh } = await useFetch('/api/items', {
 - `useState` is Nuxt's SSR-friendly shared state. Use it for small app-wide
   values; it is request-scoped and serializable.
 - Use Pinia (via `@pinia/nuxt`) for larger or structured stores. See
-  [pinia.md](pinia.md).
+  [pinia.md](../vue/pinia.md).
 - Do not use module-level `ref`/`reactive` as request-scoped state. In SSR it
   is shared across requests and can leak user data.
 - Prefer server state in `useAsyncData`/`useFetch` and UI state in components
@@ -133,18 +133,18 @@ const { data, pending, error, refresh } = await useFetch('/api/items', {
 - Use `app.config.ts` for app-level defaults that are safe to expose on both
   sides; use `nuxt.config.ts` for build and module configuration.
 - Nuxt uses Vite by default to build the app; prefer Nuxt's config/module hooks
-  over adding an independent Vite pipeline. See [vite.md](vite.md).
+  over adding an independent Vite pipeline. See [vite.md](../vite/vite.md).
 - Nuxt 4 generates TypeScript configuration and types. It does not type-check
   by default; run `npx nuxt typecheck` or enable `typescript.typeCheck`. At
   verification, install `vue-tsc` with `typescript@6`: Nuxt's docs state that
   `vue-tsc` is not yet compatible with TypeScript 7. See the
   [Nuxt TypeScript guide](https://nuxt.com/docs/guide/concepts/typescript) and
-  [typescript.md](typescript.md).
+  [typescript.md](../typescript/typescript.md).
 - Nuxt UI is a Tailwind-based component library for Nuxt and Vue; see
-  [nuxt-ui.md](nuxt-ui.md).
+  [nuxt-ui.md](../nuxt-ui/nuxt-ui.md).
 - Use `@nuxt/test-utils` for unit/integration tests and Playwright for browser
   E2E. Keep test data isolated from the real API and database. See
-  [testing.md](testing.md).
+  [testing.md](../web/testing.md).
 - Nuxt 4.7 can opt into Nitro v3 by installing `nitro` as a dependency. It is
   highly experimental and intended as a preview of Nuxt 5; use a branch and do
   not ship it casually. Nuxt 4.7 also adds experimental WebMCP support, dev

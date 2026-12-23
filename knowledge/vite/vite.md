@@ -127,8 +127,8 @@ export default defineConfig({
   Check migration warnings when upgrading from Vite 7.
 - Vite's `tsconfig` use is partial: `isolatedModules`, `useDefineForClassFields`,
   and certain transform options matter; `target` is ignored by Vite. Follow
-  [typescript.md](typescript.md) for compiler settings.
-- Vitest 5 requires Vite >=6.4 and Node >=22.12. See [testing.md](testing.md).
+  [typescript.md](../typescript/typescript.md) for compiler settings.
+- Vitest 5 requires Vite >=6.4 and Node >=22.12. See [testing.md](../web/testing.md).
 - Nuxt configures Vite internally. Prefer Nuxt's module/config hooks over
   adding a second independent Vite pipeline.
 
