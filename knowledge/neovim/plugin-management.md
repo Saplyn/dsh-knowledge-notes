@@ -69,6 +69,8 @@ in config). Search path is `'packpath'`, not `'runtimepath'`.
 - Third-party managers are optional; built-in `vim.pack` covers install/update
   without lazy-loading. Do not mix manager-managed and `vim.pack`-managed
   copies of the same plugin.
+- See [folke-plugins.md](folke-plugins.md) for a survey of the plugins built
+  around lazy.nvim (LazyVim, snacks, which-key, trouble, noice, and others).
 
 ## Starter configurations
 
