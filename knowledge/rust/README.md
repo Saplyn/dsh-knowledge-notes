@@ -36,6 +36,7 @@ target the 2024 edition.
 | [modern-rust.md](modern-rust.md) | Edition 2024 and notable stable features through Rust 1.100 |
 | [serde.md](serde.md) | Serde data model, derive and attributes, enum tagging, lifetimes, feature flags, no_std, manual impls |
 | [serde-formats.md](serde-formats.md) | Choosing and using serde_json, toml, ron and related formats: features, limits, security, pitfalls |
+| [publishing.md](publishing.md) | Publishing Rust crates to crates.io: required metadata, README/license, MSRV, dry-run, workspace path-dependency versions, publish order, SemVer/release |
 
 ## High-frequency rules
 
