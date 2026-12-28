@@ -37,6 +37,7 @@ target the 2024 edition.
 | [serde.md](serde.md) | Serde data model, derive and attributes, enum tagging, lifetimes, feature flags, no_std, manual impls |
 | [serde-formats.md](serde-formats.md) | Choosing and using serde_json, toml, ron and related formats: features, limits, security, pitfalls |
 | [publishing.md](publishing.md) | Publishing Rust crates to crates.io: required metadata, README/license, MSRV, dry-run, workspace path-dependency versions, publish order, SemVer/release |
+| [designing-interfaces.md](designing-interfaces.md) | Designing Rust interfaces: unsurprising, flexible, obvious, constrained APIs; dyn compatibility, generic vs dyn, wrappers, fallible destructors, docs, semver, sealed traits, hidden contracts |
 
 ## High-frequency rules
 
@@ -100,3 +101,7 @@ These are deliberate follow-ups, not hidden gaps:
 
 When a follow-up is requested, extend this domain with focused notes instead of
 growing existing files indefinitely.
+
+## Additional resources
+
+- [Rust for Rustaceans (Jon Gjengset, No Starch Press, 2021)](https://nostarch.com/rust-rustaceans)

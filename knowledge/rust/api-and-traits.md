@@ -3,6 +3,8 @@
 > Last verified: 2026-12-17 · Applies to: Rust 1.100.1 (2024 edition) · Status: verified
 > Sources: [Rust API Guidelines](https://rust-lang.github.io/api-guidelines/), [The Book: generics and traits](https://doc.rust-lang.org/book/ch10-00-generics.html), [Rust Design Patterns](https://rust-unofficial.github.io/patterns/), [std::convert](https://doc.rust-lang.org/std/convert/)
 
+Deep dive on API contracts, semantic versioning, sealed traits, hidden contracts, and fallible destructors: [designing-interfaces.md](designing-interfaces.md).
+
 ## Naming
 
 | Form | Meaning | Examples |
