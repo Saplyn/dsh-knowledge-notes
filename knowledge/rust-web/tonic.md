@@ -1,7 +1,7 @@
 # tonic: gRPC over HTTP/2
 
-> Last verified: 2026-12-21 · Applies to: tonic 0.14.11, tonic-prost 0.14.11, tonic-prost-build 0.14.11, prost 0.14 · Status: verified
-> Sources: [tonic docs](https://docs.rs/tonic/0.14.11/tonic/), [tonic-prost-build](https://docs.rs/tonic-prost-build/0.14.11/tonic_prost_build/), [Channel](https://docs.rs/tonic/0.14.11/tonic/transport/struct.Channel.html), [Server](https://docs.rs/tonic/0.14.11/tonic/transport/struct.Server.html), [Interceptor](https://docs.rs/tonic/0.14.11/tonic/service/interceptor/trait.Interceptor.html)
+> Last verified: 2026-12-29 · Applies to: tonic 0.14.11, tonic-prost 0.14.11, tonic-prost-build 0.14.11, tonic-health/reflection/web 0.14.11, prost 0.14 · Status: verified
+> Sources: [tonic docs](https://docs.rs/tonic/0.14.11/tonic/), [tonic-prost-build](https://docs.rs/tonic-prost-build/0.14.11/tonic_prost_build/), [Channel](https://docs.rs/tonic/0.14.11/tonic/transport/struct.Channel.html), [Server](https://docs.rs/tonic/0.14.11/tonic/transport/struct.Server.html), [Interceptor](https://docs.rs/tonic/0.14.11/tonic/service/interceptor/trait.Interceptor.html), [tonic-health](https://docs.rs/tonic-health/0.14.11/tonic_health/), [tonic-reflection](https://docs.rs/tonic-reflection/0.14.11/tonic_reflection/), [tonic-web](https://docs.rs/tonic-web/0.14.11/tonic_web/)
 
 Tonic is a gRPC-over-HTTP/2 implementation focused on performance,
 interoperability and async Rust. Its transport server/client is built on Tokio,
@@ -161,6 +161,22 @@ and bidirectional streaming.
 - Backpressure is per-stream at the HTTP/2 flow-control level; a slow consumer
   can block the producer. Bound queues and handle cancellation.
 
+## How tonic maps to the gRPC protocol
+
+- Generated routes follow `/<proto package>.<Service>/<Method>`; the package,
+  service and method names form the protocol's case-sensitive HTTP/2 `:path`.
+- Tonic is a generic gRPC-over-HTTP/2 library; `tonic-prost` supplies the
+  protobuf codec plus the 5-byte gRPC message framing, while transport handles
+  HTTP/2 streams, headers and trailers.
+- Request metadata maps to HTTP/2 request headers; server initial metadata maps
+  to response headers; trailing metadata maps to HTTP/2 trailers. `Status` maps
+  to `grpc-status` / `grpc-message` (and `grpc-status-details-bin` when details
+  are carried).
+- Native clients and servers use HTTP/2; cleartext `http://` is h2c, while
+  `https://` relies on ALPN. See the gRPC notes for the wire-level contract:
+  [core concepts](../grpc/concepts.md), [wire protocol](../grpc/wire-protocol.md),
+  [status codes and errors](../grpc/status-and-errors.md).
+
 ## Message limits, deadlines and transport features
 
 - **Message size:** by default the decoding limit is 4 MiB and the encoding
@@ -262,6 +278,72 @@ axum::serve(listener, app).await?;
 - `Server::add_routes(Routes)` is the Tonic-side equivalent for composing
   routed services under Tonic's server builder.
 
+## Health checking, reflection and gRPC-Web crates
+
+- **Health (`tonic-health = "0.14"`)** implements the standard
+  `grpc.health.v1.Health` service:
+
+  ```rust
+  let (health_reporter, health_service) = tonic_health::server::health_reporter();
+  health_reporter
+      .set_serving::<GreeterServer<MyGreeter>>()
+      .await;
+  Server::builder()
+      .add_service(health_service)
+      .add_service(GreeterServer::new(MyGreeter))
+      .serve(addr)
+      .await?;
+  ```
+
+  `set_serving`/`set_not_serving` are keyed by the generated server type's
+  service name. Update the reporter when the service becomes not serving or is
+  shut down. `HealthReporter` is cloneable for updating from another task.
+  This is the standard gRPC health service described in
+  [health checking](../grpc/services.md).
+- **Reflection (`tonic-reflection = "0.14"`, feature `server`)** implements the
+  standard `grpc.reflection.v1` and `grpc.reflection.v1alpha` services. Have
+  `tonic-prost-build` emit a descriptor set and include it:
+
+  ```rust
+  // build.rs
+  tonic_prost_build::configure()
+      .file_descriptor_set_path(
+          std::path::PathBuf::from(std::env::var("OUT_DIR")?).join("helloworld_descriptor.bin"),
+      )
+      .compile_protos(&["proto/helloworld.proto"], &["proto"])?;
+
+  // application
+  const FILE_DESCRIPTOR_SET: &[u8] =
+      tonic::include_file_descriptor_set!("helloworld_descriptor");
+
+  let reflection = tonic_reflection::server::Builder::configure()
+      .register_encoded_file_descriptor_set(FILE_DESCRIPTOR_SET)
+      .build_v1()?;
+  // Server::builder().add_service(reflection)
+  ```
+
+  `build_v1()` serves v1; `build_v1alpha()` serves the legacy v1alpha service
+  used by older clients such as some `grpcurl` versions. Serving both is a
+  common compatibility move. Reflection is not enabled by default and exposes
+  your schema, so treat it as a deliberate deployment decision.
+- **gRPC-Web (`tonic-web = "0.14"`)** translates gRPC-Web requests for a Tonic
+  server without a separate proxy and adds CORS handling for gRPC-Web
+  preflight requests:
+
+  ```rust
+  Server::builder()
+      .accept_http1(true) // for cleartext HTTP/1 browser clients
+      .layer(tonic_web::GrpcWebLayer::new())
+      .add_service(GreeterServer::new(MyGreeter))
+      .serve(addr)
+      .await?;
+  ```
+
+  With TLS, browsers negotiate HTTP/2 through ALPN and `accept_http1` is not
+  needed. Only unary and server-streaming calls are supported; client and
+  bidirectional streaming and WebSocket transports are not. See the
+  [gRPC-Web protocol differences](../grpc/wire-protocol.md).
+
 ## Pitfalls
 
 - **Forgetting the Tonic 0.14 split.** Missing `tonic-prost` or using
@@ -282,9 +364,19 @@ axum::serve(listener, app).await?;
   `spawn_blocking` for synchronous dependencies.
 - **Assuming TLS is enabled.** TLS features are opt-in; verify `https://`
   client configuration and trust roots explicitly.
+- **Expecting gRPC service-config retries.** Tonic 0.14 does not implement
+  service-config retry or hedging policies. Add retries with a tower retry
+  layer or application logic, bound them, and deduplicate non-idempotent
+  requests. See [gRPC retries and hedging](../grpc/reliability.md).
 
 ## Related
 
+- gRPC protocol: [core concepts](../grpc/concepts.md),
+  [wire protocol](../grpc/wire-protocol.md),
+  [status codes and errors](../grpc/status-and-errors.md),
+  [reliability](../grpc/reliability.md),
+  [health checking and reflection](../grpc/services.md),
+  [authentication](../grpc/auth.md)
 - Runtime and shutdown: [Tokio](tokio.md)
 - Protocol engine and HTTP/2: [hyper](hyper.md)
 - Middleware and channels: [tower](tower.md)
