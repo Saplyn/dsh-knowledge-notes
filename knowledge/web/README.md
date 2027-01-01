@@ -103,10 +103,11 @@ Local toolchain at verification: Node 26.13.1, npm 11.20.0, Bun 1.4.4, Deno
 | [runtime-and-packages.md](runtime-and-packages.md) | Node/Bun/Deno, npm/JSR, module format, TypeScript execution |
 | [testing.md](testing.md) | Vitest, Vue Test Utils, Nuxt tests, test strategy |
 | [browser-automation.md](browser-automation.md) | Playwright, Puppeteer, locators, fixtures, CI |
-| [animejs.md](animejs.md) | Anime.js animation, timelines, stagger, scope |
+| [animejs.md](animejs.md) | Anime.js 5 engine: install/import, animation basics, timelines, stagger, larger features, v4-to-v5 changes, Vue/Nuxt integration, and the separate editor package |
 | [icones.md](icones.md) | Icones/Iconify search, Vue/Nuxt/Tailwind usage, SSR and licensing |
 | [mermaid.md](mermaid.md) | Mermaid syntax, v13 migration, Vue integration, security |
 | [javascript-naming.md](javascript-naming.md) | JavaScript/TypeScript naming conventions: identifiers, constants, files; Vue component, prop, event, composable, directive and Pinia store naming; React component, hook, state and event naming; TypeScript and lint enforcement |
+| [animejs-editor.md](animejs-editor.md) | Anime.js Editor (@animatorkit/editor): setup with Vite or save server, id-driven source-saving workflow, editable calls, timeline children, versions/undo, Editor Kit vs free, AI agent rules, production, troubleshooting |
 
 ## High-frequency rules
 
